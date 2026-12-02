@@ -9,7 +9,7 @@ End-to-end analysis of employee attrition for 1,470 employees using **Python, Po
 | | |
 |---|---|
 | Domain | HR analytics |
-| Data | 1,470 employees, 35 original columns (IBM HR Analytics sample dataset, fictional data, [add Kaggle link]) |
+| Data | 1,470 employees, 35 original columns (IBM HR Analytics sample dataset, fictional data, [(https://www.kaggle.com/datasets/pavansubhasht/ibm-hr-analytics-attrition-dataset)]) |
 | Tools | Python (pandas, scikit-learn, matplotlib, seaborn), PostgreSQL, SQL, Power BI |
 | Deliverables | Analysis notebook, SQL queries, 2-page Power BI dashboard, attrition model |
 
@@ -88,7 +88,7 @@ HR-Analytics-Employee-Retention/
 │   ├── db1.png
 │   └── db2.png
 │
-├── notebook/
+├── notebooks/
 │   └── employee_attrition_analysis.ipynb
 │
 ├── powerbi/
@@ -107,4 +107,4 @@ HR-Analytics-Employee-Retention/
 - Add a natural-language question-to-SQL assistant.
 
 ## Author
-**Anjali Kumari** · [www.linkedin.com/in/anjali-kumari-b5581823a] · [kumarianjali6246@gmail.com]
+**Anjali Kumari** · linkedin: <www.linkedin.com/in/anjali-kumari-b5581823a> · <kumarianjali6246@gmail.com>
